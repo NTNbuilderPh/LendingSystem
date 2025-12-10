@@ -1,0 +1,14 @@
+C:\Users\Mortred\source\repos\Lending System\bin\Debug\Lending System.exe.config
+C:\Users\Mortred\source\repos\Lending System\bin\Debug\Lending System.exe
+C:\Users\Mortred\source\repos\Lending System\bin\Debug\Lending System.pdb
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending System.csproj.AssemblyReference.cache
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending_System.Properties.Resources.resources
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending System.csproj.GenerateResource.cache
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending System.csproj.CoreCompileInputs.cache
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending System.exe
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending System.pdb
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending System.exe.config
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending_System.AdminDashboard.resources
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending_System.frmLending.resources
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending_System.Cashierdashboard.CashierDashboard.resources
+C:\Users\Mortred\source\repos\Lending System\obj\Debug\Lending_System.officerdashboard.OfficerDashboard.resources

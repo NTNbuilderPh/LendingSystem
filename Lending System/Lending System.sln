@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lending System", "Lending System.csproj", "{3E69FD8F-8126-42BC-9331-21247F146099}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E69FD8F-8126-42BC-9331-21247F146099}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E69FD8F-8126-42BC-9331-21247F146099}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E69FD8F-8126-42BC-9331-21247F146099}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E69FD8F-8126-42BC-9331-21247F146099}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B48911C5-3D86-4EFB-9153-227287C8CD15}
+	EndGlobalSection
+EndGlobal
